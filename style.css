@@ -1,0 +1,66 @@
+/* Reset default margins and set background */
+body {
+  margin: 0;
+  background-color: #0d0d0d;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main clock container with shadow and rounded corners */
+.clock-box {
+  background-color: #000;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+  color: red;
+  text-align: center;
+  width: 300px;
+}
+
+/* Time display styling */
+.clock {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+/* Grid layout for info panel */
+.info-panel {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  font-size: 18px;
+}
+
+/* Styling for each info box */
+.info-panel div {
+  background-color: rgba(255, 0, 0, 0.1);
+  padding: 6px;
+  border-radius: 5px;
+}
+
+
+/* Dark mode styles */
+body.dark-mode {
+  background-color: #0d0d0d;
+}
+
+body.dark-mode .clock-box {
+  background-color: #000;
+  color: red;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+body.dark-mode #themeToggle {
+  background-color: #444;
+  color: white;
+}
+
+/* Light mode styles */
+body.light-mode {
+  background-color: #f4f4f4;
+}
